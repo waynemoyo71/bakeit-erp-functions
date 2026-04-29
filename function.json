@@ -1,0 +1,5 @@
+{
+  "scriptFile": "dist/index.js",
+  "entryPoint": "app",
+  "bindings": []
+}

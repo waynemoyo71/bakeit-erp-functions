@@ -1,0 +1,17 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "FIREBASE_PROJECT_ID": "your-project-id",
+    "FIREBASE_STORAGE_BUCKET": "your-storage-bucket.appspot.com",
+    "FIREBASE_DATABASE_URL": "https://your-project-id.firebaseio.com",
+    "FIREBASE_API_KEY": "your-api-key",
+    "FIREBASE_AUTH_DOMAIN": "your-project-id.firebaseapp.com"
+  },
+  "Host": {
+    "CORS": "*",
+    "CORSCredentials": false
+  },
+  "ConnectionStrings": {}
+}
